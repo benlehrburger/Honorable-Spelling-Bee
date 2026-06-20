@@ -1,0 +1,12 @@
+{
+  "name": "Order in the Court",
+  "short_name": "Order",
+  "description": "The Honorable Spelling Bee — infinite, legal-themed.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#faf6ed",
+  "theme_color": "#c9a227",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
